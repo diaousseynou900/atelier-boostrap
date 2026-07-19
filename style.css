@@ -1,0 +1,39 @@
+.hero{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    height: 80vh;
+    align-items: center;
+    background-image: url(https://i.pinimg.com/1200x/d6/ed/de/d6edde861289b5be51b07b8a4374d9e0.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 0%;
+    
+}
+h1{
+    color: green;
+}
+p{
+    color: green;
+}
+header{
+     display: flex;
+    align-items: center;
+    padding: 10px ;
+}
+.img1{
+    height: 80px;
+    width: 80px;
+}
+h3{
+    text-align: center;
+    padding: 20px;
+}
+p{
+    color: black
+}
+.carte1{
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
